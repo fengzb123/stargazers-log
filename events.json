@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "octocat/Hello-World",
+    "user": "octocat",
+    "starredAt": "2026-07-18T14:30:00Z",
+    "description": "A sample repository for learning GitHub workflows."
+  },
+  {
+    "repo": "microsoft/vscode",
+    "user": "alice",
+    "starredAt": "2026-07-20T09:15:00Z",
+    "description": "Visual Studio Code, the popular editor built for modern development."
+  },
+  {
+    "repo": "facebook/react",
+    "user": "sam",
+    "starredAt": "2026-07-22T18:45:00Z",
+    "description": "A JavaScript library for building user interfaces."
+  },
+  {
+    "repo": "vercel/next.js",
+    "user": "maya",
+    "starredAt": "2026-07-23T11:20:00Z",
+    "description": "The React framework for production."
+  }
+]
